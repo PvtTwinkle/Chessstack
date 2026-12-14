@@ -31,7 +31,7 @@
 # straight into the database, so each one must match the SHA-256 committed in
 # seed-checksums/<release>.sha256 or the build fails. A new data release needs
 # its own checksum file.
-FROM alpine:3.24 AS seeds
+FROM alpine:3.25 AS seeds
 
 RUN apk add --no-cache curl
 
